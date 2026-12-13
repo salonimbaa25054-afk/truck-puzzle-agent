@@ -1,0 +1,16 @@
+node_modules
+.env*
+!.env.example
+.eve
+.vercel
+.next
+.output
+.nitro
+dist
+.DS_Store
+*.tsbuildinfo
+
+# generated at runtime from the seed data
+data/store.json
+data/outbox.json
+data/briefing.md
